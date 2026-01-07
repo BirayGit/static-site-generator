@@ -2,8 +2,8 @@ from enum import Enum
 
 class TextType(Enum):
     TEXT = "text"
-    BOLD_TEXT = "bold" # **bold**
-    ITALIC_TEXT = "italic" # _earth_
+    BOLD = "bold" # **bold**
+    ITALIC = "italic" # _earth_
     CODE = "code" # `code`
     LINK = "link" # [anchor text](url)
     IMAGE = "image" # ![alt text](url)"
